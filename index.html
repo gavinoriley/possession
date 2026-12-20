@@ -58,7 +58,7 @@ overflow: hidden;
 position: relative;
 }
 
-/* FROSTED TOP NAV BAR */
+
 .top-nav-bar {
 position: fixed;
 top: 0;
@@ -72,7 +72,7 @@ justify-content: space-between;
 padding: 0 22px;
 }
 
-/* Frosted bar background lives on a pseudo-element so only its opacity is animated (no backdrop-filter transition = no flicker) */
+
 .top-nav-bar::before {
 content: '';
 position: absolute;
@@ -88,7 +88,7 @@ will-change: opacity;
 }
 .top-nav-bar.menu-open::before { opacity: 0; }
 
-/* Centered logo in the nav bar */
+
 .nav-center-logo {
 position: absolute;
 top: env(safe-area-inset-top, 0px);
@@ -122,7 +122,7 @@ padding: 5px 10px;
 }
 }
 
-/* MENU */
+
 .menu-toggle {
 position: relative;
 top: auto;
@@ -289,7 +289,7 @@ border-color: #888;
 color: #fff;
 }
 
-/* SOCIALS */
+
 .hero-socials {
 position: relative;
 top: auto;
@@ -392,7 +392,7 @@ height: 14px;
 fill: currentColor;
 }
 
-/* Core Stage Elements */
+
 .stage {
 display: flex;
 flex-direction: column;
@@ -437,7 +437,7 @@ color: #dddddd;
 transition: color 0.15s ease;
 }
 
-/* Glitch Shock Effect Classes */
+
 .glitch-flash-hamachi {
 animation: flash-h 0.12s ease-out;
 }
@@ -591,7 +591,7 @@ share on x
 </main>
 
 <script>
-// MENU CONTROLS (frosted nav - matched to homepage)
+
 const menuToggle = document.getElementById('menuToggleBtn');
 const navOverlay = document.getElementById('mainNavOverlay');
 const menuLinksWrapper = document.getElementById('menuLinksWrapper');
@@ -666,7 +666,7 @@ navOverlay.addEventListener('click', (e) => {
 if (e.target === navOverlay) toggleMenu();
 });
 
-// SHARE DROPDOWN
+
 const shareEngineTrigger = document.getElementById('shareEngineTrigger');
 const shareDropdownPanel = document.getElementById('shareDropdownPanel');
 const copyLinkActionBtn = document.getElementById('copyLinkActionBtn');
@@ -706,7 +706,7 @@ openContactPanel(e);
 });
 }
 
-// Content Data Assets
+
 const hamachiImages = ['https://gavinoriley.github.io/assets/hamademonflip1.png'];
 const demonImages = ['https://gavinoriley.github.io/assets/hamademonflip2.png'];
 
@@ -738,19 +738,19 @@ const dialogueEl = document.getElementById('dialogueText');
 
 let isProcessingClick = false;
 
-// Strict Toggle Sequence Logic Setup
+
 let nextSpeaker = 'demon';
 let lastHamachiText = "";
 let lastDemonText = "";
 
-// Initialize display configuration state
+
 window.addEventListener('DOMContentLoaded', () => {
 const initialText = hamachiDialogue[Math.floor(Math.random() * hamachiDialogue.length)];
 dialogueEl.textContent = initialText;
 lastHamachiText = initialText;
 });
 
-// Alternate Engine Mechanics
+
 spriteEl.addEventListener('click', () => {
 if (isProcessingClick) return;
 isProcessingClick = true;
@@ -793,7 +793,7 @@ isProcessingClick = false;
 });
 </script>
 <script>
-// NAV BAR STATE SYNC (matches homepage): fades the frosted bar out while the menu overlay is open
+
 (function () {
 var btn = document.getElementById('menuToggleBtn');
 var overlay = document.getElementById('mainNavOverlay');
